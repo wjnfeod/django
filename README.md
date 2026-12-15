@@ -4,6 +4,6 @@
 
 - [Практика 1](https://github.com/wjnfeod/practice_1)
 
-- [Практика 2]()
+- [Практика 2](https://github.com/wjnfeod/practice_2)
 
 - [Практика 3]()
